@@ -1,4 +1,4 @@
-# 🇯🇴 Jordan AI Strategy Assistant 🤖🇯🇴
+# 🇯🇴 Jordan AI Strategy Assistant 🤖
 
 🧠 An Arabic AI-powered chatbot that answers questions about Jordan's National AI Strategy using a fully local RAG architecture.
 
